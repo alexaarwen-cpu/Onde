@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ondé – Batik Laptop Bag</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(180deg, #fff8e1, #f9e4b7);
+      color: #333;
+    }
+    header {
+      text-align: center;
+      background: linear-gradient(180deg, #683c0a, #462704);
+      padding: 2rem 1rem;
+      color: white;
+    }
+    header img.logo {
+      width: 150px;
+      display: block;
+      margin: 0 auto 10px;
+    }
+    main {
+      max-width: 900px;
+      margin: auto;
+      padding: 2rem;
+      background: #fffaf0;
+      border-radius: 20px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    }
+    section.hero {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    section.hero img.bag {
+      width: 320px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    }
+    h1, h2 {
+      color: #f5bd82;
+    }
+    #content {
+      margin-bottom: 2rem;
+      background: none;
+      color: #2c1a08;
+    }
+    .price-list {
+      background-color: #fff;
+      padding: 1rem 1.5rem;
+      border-radius: 10px;
+      border: 1px solid #e1c089;
+      color: #000;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      font-size: 0.9rem;
+      background: linear-gradient(180deg, #5a3c1b, #8b5e2b);
+      color: white;
+      margin-top: 2rem;
+    }
+    footer a {
+      color: #ffdb9c;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    footer a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+    .lang-switch {
+      text-align: right;
+      margin-bottom: 1rem;
+    }
+    .lang-switch button {
+      margin-left: 8px;
+      padding: 5px 10px;
+      border: none;
+      border-radius: 5px;
+      background-color: #b38853;
+      color: #fff;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .lang-switch button:hover {
+      background-color: #9c7745;
+    }
+
+    /* Shop Section */
+    .shop {
+      margin-top: 2rem;
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 12px;
+      border: 1px solid #e1c089;
+    }
+    .shop label {
+      display: block;
+      margin-top: 10px;
+      font-weight: 600;
+    }
+    .shop input, .shop textarea {
+      width: 100%;
+      padding: 8px;
+      border-radius: 6px;
+      border: 1px solid #c9a56a;
+      margin-top: 4px;
+    }
+    .shop button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      background: #8b5e2b;
+      color: white;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .shop button:hover {
+      background: #6e471d;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="onde logo.png" alt="Onde Logo" class="logo" />
+    <h1>Ondé – Batik Laptop Bag</h1>
+    <p>Eksport ke China | Export to China | 出口到中国</p>
+  </header>
+
+  <main>
+    <div class="lang-switch">
+      <button onclick="setLang('id')">🇮🇩 Indonesia</button>
+      <button onclick="setLang('en')">🇬🇧 English</button>
+      <button onclick="setLang('cn')">🇨🇳 中文</button>
+    </div>
+
+    <section class="hero">
+      <img src="tas.jpg" alt="Onde Batik Laptop Bag" class="bag" />
+    </section>
+
+    <section id="content">
+      <h2>Halo dari Ondé!</h2>
+      <p>Kami mempersembahkan <b>Tas Laptop Batik Betawi</b> — tas dengan sentuhan tradisional yang berpadu dengan gaya modern. Tas ini bisa digunakan sebagai tas laptop maupun tas harian, dan memiliki fitur <b>ita bag</b> transparan agar kamu bisa mengekspresikan kepribadianmu lewat pin atau keychain favorit!</p>
+    </section>
+
+    <section class="price-list">
+      <h2>Detail Lapisan Tas</h2>
+      <ul>
+        <li>Front (40cm x 36cm)</li>
+        <li>Sides (40cm x 10cm) x 2</li>
+        <li>Front Pocket (24cm x 10cm)</li>
+        <li>Back + Cover (57cm x 36cm)</li>
+        <li>Bottom (36cm x 10cm)</li>
+      </ul>
+    </section>
+
+    <section class="shop">
+      <h2>Shop Here</h2>
+      <p>Isi data berikut untuk memesan tas Ondé:</p>
+
+      <form id="orderForm" onsubmit="sendOrder(event)">
+        <label>Nama Lengkap</label>
+        <input type="text" id="name" required />
+
+        <label>Email</label>
+        <input type="email" id="email" required />
+
+        <label>Alamat Lengkap</label>
+        <textarea id="address" required></textarea>
+
+        <label>No. HP / WhatsApp</label>
+        <input type="text" id="phone" required />
+
+        <button type="submit">Kirim Pesanan</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Ondé Batik | Handcrafted with Love | 
+    联系我们: hello@onde.com <br>
+    <a href="https://www.yourOnde.com">yourOnde.com</a>
+  </footer>
+
+  <script>
+    const translations = {
+      id: {
+        title: 'Halo dari Ondé!',
+        text: 'Kami mempersembahkan Tas Laptop Batik Betawi — tas dengan sentuhan tradisional yang berpadu dengan gaya modern. Tas ini bisa digunakan sebagai tas laptop maupun tas harian, dan memiliki fitur ita bag transparan agar kamu bisa mengekspresikan kepribadianmu lewat pin atau keychain favorit!'
+      },
+      en: {
+        title: 'Hello from Ondé!',
+        text: 'We present the Betawi Batik Laptop Bag — a blend of traditional patterns and modern style. This bag functions both as a laptop bag and a casual daily bag, featuring a transparent ita bag layer that lets you express your personality through pins or keychains!'
+      },
+      cn: {
+        title: '来自Ondé的问候！',
+        text: '我们推出Betawi蜡染笔记本电脑包——将传统与现代完美结合。这款包既可用作笔记本电脑包，也可作为日常背包。它还带有透明的ita bag设计，让您展示自己喜欢的徽章或钥匙扣！'
+      }
+    };
+
+    function setLang(lang) {
+      document.querySelector('#content h2').innerText = translations[lang].title;
+      document.querySelector('#content p').innerText = translations[lang].text;
+    }
+
+    function sendOrder(event) {
+      event.preventDefault();
+      alert("Pesanan berhasil dikirim! Untuk sistem real, kamu perlu backend seperti Google Forms, PHP, atau database.");
+    }
+  </script>
+</body>
+</html>
